@@ -1,0 +1,3 @@
+﻿Optimization method,Rotor positions,Mean torque (N·m),Peak-to-peak torque ripple (%)
+FEA-MMTO,60,6.62373723909139,8.681235207563553
+EMC-MMTO,60,6.522073799125559,5.149457963429204
